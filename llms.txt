@@ -1,0 +1,123 @@
+# bowo.abamix.com
+
+> Briefing-Oriented Work (BoWo) — strukturierte Methode für die Zusammenarbeit zwischen Menschen und KI-Systemen.
+> Leitgedanke: Delegate the work. Keep the judgment.
+> Betreiberin der Website: abamix GmbH · Methodeneigentümerin: abamix Capital GmbH
+
+BoWo gliedert KI-Aufgaben in drei Phasen: BRIEF (Auftrag erteilen), WORK (KI arbeitet), CHECK (Mensch beurteilt).
+Die Methode richtet sich an Fach- und Führungskräfte, die KI-Werkzeuge strukturiert einsetzen wollen.
+
+## Methode (Deutsch)
+
+- /methode/ — BoWo-Überblick: die drei Phasen im Zusammenhang
+- /methode/brief/ — Phase BRIEF: Aufgabe präzise formulieren
+- /methode/work/ — Phase WORK: KI-Ausgabe steuern und beobachten
+- /methode/check/ — Phase CHECK: Ergebnis beurteilen (Accept / Revise / Override / Stop)
+- /methode/einstufung/ — Einstufungswerkzeug: Aufgabe einordnen
+
+## Konstruierte Beispiele (Deutsch)
+
+- /beispiele/ — Übersicht
+- /beispiele/meeting-zusammenfassung/
+- /beispiele/verzoegerungsmail/
+- /beispiele/competitive-intelligence/
+- /beispiele/angebots-review/
+- /beispiele/go-no-go-entscheidung/
+
+## Tutorials (Deutsch)
+
+- /tutorials/ — Übersicht
+- /tutorials/ersten-brief-schreiben/
+- /tutorials/brief-tiefe/
+- /tutorials/selbst-mit-ki-durch-ki/
+- /tutorials/gegen-kriterien-pruefen/
+- /tutorials/brief-nachbessern/
+
+## Einsatz nach Rolle (Deutsch)
+
+- /einsatz/ — Überblick
+- /einsatz/geschaeftsfuehrung/
+- /einsatz/bereichsleitung/
+- /einsatz/fuehrungskraefte/
+- /einsatz/fachkraefte/
+- /einsatz/teams/
+- /einsatz/governance/
+- /einsatz/lehre/
+
+## Wissen (Deutsch)
+
+- /wissen/ — Übersicht
+- /wissen/ai-leadership/
+- /wissen/briefing-oriented-leadership/
+- /wissen/prompt-evaluation/
+- /wissen/urteilskraft/
+- /wissen/glossar/
+- /briefing-library/ — Informationsseite Briefing Library
+
+## Fragen / Einstieg / Rechtliches (Deutsch)
+
+- /fragen/
+- /einstieg/
+- /impressum/
+- /datenschutz/
+- /rechtehinweis/
+
+## Method (English)
+
+- /en/method/ — BoWo overview
+- /en/method/brief/
+- /en/method/work/
+- /en/method/check/
+- /en/method/assessment/
+
+## Constructed Examples (English)
+
+- /en/examples/
+- /en/examples/meeting-summary/
+- /en/examples/delay-email/
+- /en/examples/competitive-intelligence/
+- /en/examples/proposal-review/
+- /en/examples/go-no-go-decision/
+
+## Tutorials (English)
+
+- /en/tutorials/
+- /en/tutorials/write-first-brief/
+- /en/tutorials/brief-depth/
+- /en/tutorials/self-with-ai-through-ai/
+- /en/tutorials/check-against-criteria/
+- /en/tutorials/improve-the-brief/
+
+## Use by Role (English)
+
+- /en/use-cases/
+- /en/use-cases/executives/
+- /en/use-cases/department-heads/
+- /en/use-cases/managers/
+- /en/use-cases/specialists/
+- /en/use-cases/teams/
+- /en/use-cases/governance/
+- /en/use-cases/education/
+
+## Knowledge (English)
+
+- /en/learn/
+- /en/learn/ai-leadership/
+- /en/learn/briefing-oriented-leadership/
+- /en/learn/prompt-evaluation/
+- /en/learn/judgment-competence/
+- /en/learn/glossary/
+- /en/briefing-library/
+
+## Further pages (English)
+
+- /en/faq/
+- /en/get-started/
+- /en/impressum/
+- /en/datenschutz/
+- /en/rechtehinweis/
+
+## Hinweise für automatisierte Clients / Notes for automated clients
+
+Inhalte dieser Website dürfen nicht für das Training von KI-Modellen verwendet werden (robots.txt).
+Content on this site must not be used for AI model training (see robots.txt).

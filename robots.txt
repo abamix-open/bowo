@@ -1,0 +1,21 @@
+User-agent: *
+Allow: /
+
+# Training-Crawler gesperrt bis W-16 (Einwilligung) geklärt ist
+# Quelle: Konzept §14.2; Answer-mode-Crawler bleiben erlaubt (F8)
+User-agent: GPTBot
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+Sitemap: https://bowo.abamix.com/sitemap.xml

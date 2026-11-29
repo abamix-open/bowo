@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 48" role="img" aria-label="BoWo™ · Briefing-Oriented Work">
+  <defs>
+    <linearGradient id="bowo-g" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9A00FF"/>
+      <stop offset="100%" stop-color="#EB690B"/>
+    </linearGradient>
+  </defs>
+  <text x="0" y="34"
+    font-family="IBM Plex Sans, system-ui, sans-serif"
+    font-size="32"
+    font-weight="700"
+    fill="url(#bowo-g)"
+    letter-spacing="-1">BoWo</text>
+  <text x="84" y="20"
+    font-family="IBM Plex Sans, system-ui, sans-serif"
+    font-size="13"
+    font-weight="400"
+    fill="url(#bowo-g)">™</text>
+  <line x1="110" y1="10" x2="110" y2="40"
+    stroke="#CBD5E1"
+    stroke-width="1"/>
+  <text x="118" y="22"
+    font-family="IBM Plex Sans, system-ui, sans-serif"
+    font-size="9"
+    font-weight="400"
+    fill="#475569"
+    letter-spacing="0.5">Briefing-Oriented</text>
+  <text x="118" y="35"
+    font-family="IBM Plex Sans, system-ui, sans-serif"
+    font-size="9"
+    font-weight="400"
+    fill="#475569"
+    letter-spacing="0.5">Work</text>
+</svg>
